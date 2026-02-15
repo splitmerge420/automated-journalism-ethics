@@ -1,0 +1,1 @@
+# Automated Journalism Ethics\n\nAutomated Journalism Ethics - Evidence-based systemic critique.\n\nKeywords: automated, journalism, ethics\n\nView full investigation: https://ai-labor-truth.manus.space
